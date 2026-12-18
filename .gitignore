@@ -27,3 +27,12 @@ Thumbs.db
 # Keep folder structure where needed
 !data/
 !data/.gitkeep
+
+# Large raw transaction datasets (keep locally)
+data/landing/card_transactions/
+data/landing/upi_transactions/
+
+# Generated Medallion outputs
+data/bronze/
+data/silver/
+data/gold/
