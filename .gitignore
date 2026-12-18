@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Generated data
+data/bronze/
+data/silver/
+data/gold/
+data/charts/
+reports/visualizations/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Keep folder structure where needed
+!data/
+!data/.gitkeep

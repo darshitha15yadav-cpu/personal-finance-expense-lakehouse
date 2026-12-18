@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<records>
+  <record><merchant_id>M0001</merchant_id><merchant_name>Fresh Mart</merchant_name><category>GROCERIES</category><city>Mumbai</city></record>
+  <record><merchant_id>M0002</merchant_id><merchant_name>Spice Kitchen</merchant_name><category>dining</category><city>Pune</city></record>
+  <record><merchant_id>M0003</merchant_id><merchant_name>Fuel Point</merchant_name><category>Fuel</category><city>Delhi</city></record>
+  <record><merchant_id>M0004</merchant_id><merchant_name>Mega Mall</merchant_name><category>Shopping</category><city>Chennai</city></record>
+  <record><merchant_id>M0005</merchant_id><merchant_name>Mystery Shop</merchant_name><category></category><city>Delhi</city></record>
+</records>

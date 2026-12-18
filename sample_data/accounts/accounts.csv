@@ -1,0 +1,5 @@
+account_id,customer_name,city,monthly_income,opened_date
+AC00001,Customer 1,Mumbai,85000,2018-03-14
+AC00002,Customer 2,Pune,62000,2019-07-01
+AC00003,Customer 3,Delhi,,2020-11-21
+AC00004,Customer 4,Chennai,120000,2016-01-30
